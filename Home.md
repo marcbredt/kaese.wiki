@@ -1,0 +1,1 @@
+![Traffic visualization for logfile contents.](https://github.com/marcbredt/kaese/blob/master/trunk/wif/images/stats.png)
